@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/buyback",
+      "destination": "/buyback.html"
+    },
+    {
+      "source": "/holidayheat",
+      "destination": "/holidayheat.html"
+    }
+  ]
+}
